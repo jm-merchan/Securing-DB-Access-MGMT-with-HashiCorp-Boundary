@@ -63,7 +63,7 @@ export TF_VAR_authmethod=$(boundary auth-methods list -format json | jq -r '.ite
 | vault_private_url      | String | Vault private endpoint FQDN (API) | vault_private_url = "https://hcp-vault-cluster-for-boundary-private-vault-4ef8978f.1bdf4150.z1.hashicorp.cloud:8200"       |
 | vault_proxy_endpoint   | String | Vault FQDN for UI access          | vault_proxy_endpoint = "https://hcp-vault-cluster-for-boundary-http-vault-d22512ab.j.cloud.hashicorp.com"                  |
 | vault_public_url       | String | Vault public endpoint FQDN (API)  | vault_public_url = "https://hcp-vault-cluster-for-boundary-public-vault-4ef8978f.1bdf4150.z1.hashicorp.cloud:8200"         |
-| vault_token            | String | Vault administrative token        | vault_token = "hvs.CAESII1E2spw7s563IIkV8sD7_NQ0CnEJ1CkKfi-zhq24Xt9GiYKImh2cy52TXdYSFpaSFFpNmpBWmZWSmRBYjFiT2gubHNPRkYQeQ" |
+| vault_token            | String | Vault administrative token        | vault_token = "<VAULT_TOKEN>" |
 | vpc                    | String | VPC id                            | vpc = "vpc-026c5921344de499e"                                                                                              |
 
 ## 2. Create Self-Managed Worker, configure RDS and Boundary/Vault
